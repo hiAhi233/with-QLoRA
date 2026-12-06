@@ -1,0 +1,14 @@
+{
+  "localizer_checkpoint": "weights/localizer_archive/GLI_MET_MEN_K32/checkpoint_selected.pt",
+  "input_profile": "brain_mri_flair_gli_met_men_png_normal_triple_v1",
+  "biomedclip_dir": "weights/biomedclip",
+  "biomedbert_dir": "weights/biomedbert",
+  "dinov2_dir": "weights/dinov2",
+  "concept_file": "configs/concepts_mri.json",
+  "top_k": 3,
+  "slice_stride": 1,
+  "min_slice_gap": 3,
+  "patch_grid": 3,
+  "adm_gamma": 0.4,
+  "strict_exposure": true
+}

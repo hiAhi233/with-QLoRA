@@ -1,0 +1,8 @@
+-r requirements.txt
+transformers>=4.51,<6
+peft>=0.17,<0.21
+accelerate>=1.2
+bitsandbytes>=0.46
+safetensors>=0.4
+nltk>=3.9
+rouge-score>=0.1.2

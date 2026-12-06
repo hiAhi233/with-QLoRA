@@ -1,0 +1,3763 @@
+{
+  "version": "anatomy-v0.1-review",
+  "concepts": [
+    {
+      "id": "brain",
+      "name_zh": "脑",
+      "kind": "organ",
+      "scope": "brain",
+      "alias_patterns": [
+        "brain"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 330,
+      "observed_aliases": [
+        "brain"
+      ],
+      "brain_training_observed_aliases": [
+        "brain"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "cerebral_hemisphere",
+      "name_zh": "大脑半球",
+      "kind": "region",
+      "scope": "brain",
+      "alias_patterns": [
+        "cerebral hemispheres?",
+        "cerebrum"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "brain",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 24,
+      "observed_aliases": [
+        "cerebral hemisphere",
+        "cerebral hemispheres",
+        "cerebrum"
+      ],
+      "brain_training_observed_aliases": [
+        "cerebral hemisphere",
+        "cerebral hemispheres",
+        "cerebrum"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "frontal_lobe",
+      "name_zh": "额叶",
+      "kind": "lobe",
+      "scope": "brain",
+      "alias_patterns": [
+        "frontal lobes?",
+        "frontal regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "cerebral_hemisphere",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 401,
+      "observed_aliases": [
+        "frontal and occipital lobe",
+        "frontal and occipital lobes",
+        "frontal and parietal",
+        "frontal and parietal lobe",
+        "frontal and parietal lobes",
+        "frontal and temporal lobes",
+        "frontal insular lobe",
+        "frontal lobe",
+        "frontal lobes",
+        "frontal parietal lobe",
+        "frontal parietal lobes",
+        "frontal parietal occipital lobe",
+        "frontal parietal region",
+        "frontal parietal temporal insular lobes",
+        "frontal region",
+        "frontal regions",
+        "frontal temporal",
+        "frontal temporal lobe",
+        "frontal temporal parietal lobes",
+        "frontal temporal region",
+        "frontal-occipital lobe",
+        "frontal-occipital lobes",
+        "frontal-parietal",
+        "frontal-parietal lobe",
+        "frontal-parietal lobes",
+        "frontal-parietal region",
+        "frontal-parietal-occipital lobe",
+        "frontal-parietal-occipital lobes",
+        "frontal-parietal-occipital region",
+        "frontal-parietal-occipital-insular lobes",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-occipital-temporal lobe",
+        "frontal-parietal-occipital-temporal lobes",
+        "frontal-parietal-temporal lobe",
+        "frontal-parietal-temporal lobes",
+        "frontal-parietal-temporal region",
+        "frontal-parietal-temporal-occipital lobe",
+        "frontal-parietal-temporal-occipital lobes",
+        "frontal-parietal-temporal-occipital region",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal",
+        "frontal-temporal lobe",
+        "frontal-temporal lobes",
+        "frontal-temporal region",
+        "frontal-temporal-insular",
+        "frontal-temporal-insular lobe",
+        "frontal-temporal-insular lobes",
+        "frontal-temporal-insular region",
+        "frontal-temporal-occipital lobe",
+        "frontal-temporal-occipital lobes",
+        "frontal-temporal-parietal lobe",
+        "frontal-temporal-parietal-insular",
+        "frontal-temporal-parietal-occipital lobes",
+        "fronto-occipital lobes",
+        "fronto-temporo-occipital lobes",
+        "frontoparietal",
+        "frontoparietal lobe",
+        "frontoparietal lobes",
+        "frontoparietal region",
+        "frontoparietal regions",
+        "frontotemporal",
+        "frontotemporal lobe",
+        "frontotemporal region",
+        "insular and frontal-parietal"
+      ],
+      "brain_training_observed_aliases": [
+        "frontal and occipital lobe",
+        "frontal and occipital lobes",
+        "frontal and parietal lobe",
+        "frontal and parietal lobes",
+        "frontal and temporal lobes",
+        "frontal lobe",
+        "frontal lobes",
+        "frontal parietal lobe",
+        "frontal parietal lobes",
+        "frontal parietal occipital lobe",
+        "frontal parietal region",
+        "frontal parietal temporal insular lobes",
+        "frontal region",
+        "frontal regions",
+        "frontal temporal",
+        "frontal temporal lobe",
+        "frontal temporal parietal lobes",
+        "frontal temporal region",
+        "frontal-occipital lobe",
+        "frontal-occipital lobes",
+        "frontal-parietal",
+        "frontal-parietal lobe",
+        "frontal-parietal lobes",
+        "frontal-parietal-occipital lobe",
+        "frontal-parietal-occipital lobes",
+        "frontal-parietal-occipital-insular lobes",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-occipital-temporal lobes",
+        "frontal-parietal-temporal lobe",
+        "frontal-parietal-temporal lobes",
+        "frontal-parietal-temporal region",
+        "frontal-parietal-temporal-occipital lobe",
+        "frontal-parietal-temporal-occipital lobes",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal",
+        "frontal-temporal lobe",
+        "frontal-temporal region",
+        "frontal-temporal-insular",
+        "frontal-temporal-insular lobe",
+        "frontal-temporal-insular lobes",
+        "frontal-temporal-insular region",
+        "frontal-temporal-occipital lobe",
+        "frontal-temporal-occipital lobes",
+        "frontal-temporal-parietal lobe",
+        "frontal-temporal-parietal-insular",
+        "frontal-temporal-parietal-occipital lobes",
+        "fronto-occipital lobes",
+        "frontoparietal",
+        "frontoparietal lobe",
+        "frontoparietal lobes",
+        "frontoparietal region",
+        "frontoparietal regions",
+        "frontotemporal lobe",
+        "frontotemporal region"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "parietal_lobe",
+      "name_zh": "顶叶",
+      "kind": "lobe",
+      "scope": "brain",
+      "alias_patterns": [
+        "parietal lobes?",
+        "parietal regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "cerebral_hemisphere",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 285,
+      "observed_aliases": [
+        "frontal and parietal",
+        "frontal and parietal lobe",
+        "frontal and parietal lobes",
+        "frontal parietal lobe",
+        "frontal parietal lobes",
+        "frontal parietal occipital lobe",
+        "frontal parietal region",
+        "frontal parietal temporal insular lobes",
+        "frontal temporal parietal lobes",
+        "frontal-parietal",
+        "frontal-parietal lobe",
+        "frontal-parietal lobes",
+        "frontal-parietal region",
+        "frontal-parietal-occipital lobe",
+        "frontal-parietal-occipital lobes",
+        "frontal-parietal-occipital region",
+        "frontal-parietal-occipital-insular lobes",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-occipital-temporal lobe",
+        "frontal-parietal-occipital-temporal lobes",
+        "frontal-parietal-temporal lobe",
+        "frontal-parietal-temporal lobes",
+        "frontal-parietal-temporal region",
+        "frontal-parietal-temporal-occipital lobe",
+        "frontal-parietal-temporal-occipital lobes",
+        "frontal-parietal-temporal-occipital region",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal-parietal lobe",
+        "frontal-temporal-parietal-insular",
+        "frontal-temporal-parietal-occipital lobes",
+        "frontoparietal",
+        "frontoparietal lobe",
+        "frontoparietal lobes",
+        "frontoparietal region",
+        "frontoparietal regions",
+        "insular and frontal-parietal",
+        "occipital-parietal lobe",
+        "occipito-parietal lobe",
+        "occipitoparietal",
+        "occipitoparietal lobe",
+        "parietal and occipital lobes",
+        "parietal and temporal lobes",
+        "parietal lobe",
+        "parietal lobes",
+        "parietal region",
+        "parietal temporal lobe",
+        "parietal-occipital lobe",
+        "parietal-occipital lobes",
+        "parietal-occipital-temporal lobe",
+        "parietal-temporal lobe",
+        "parietal-temporal-occipital lobes",
+        "parieto-occipital",
+        "parieto-occipital lobe",
+        "parieto-occipital lobes",
+        "parieto-occipital region",
+        "parieto-occipito-temporal lobe",
+        "parietotemporal region",
+        "temporal and parietal lobes",
+        "temporal parietal lobe",
+        "temporal-occipital-parietal lobe",
+        "temporal-occipital-parietal lobes",
+        "temporal-parietal lobe"
+      ],
+      "brain_training_observed_aliases": [
+        "frontal and parietal lobe",
+        "frontal and parietal lobes",
+        "frontal parietal lobe",
+        "frontal parietal lobes",
+        "frontal parietal occipital lobe",
+        "frontal parietal region",
+        "frontal parietal temporal insular lobes",
+        "frontal temporal parietal lobes",
+        "frontal-parietal",
+        "frontal-parietal lobe",
+        "frontal-parietal lobes",
+        "frontal-parietal-occipital lobe",
+        "frontal-parietal-occipital lobes",
+        "frontal-parietal-occipital-insular lobes",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-occipital-temporal lobes",
+        "frontal-parietal-temporal lobe",
+        "frontal-parietal-temporal lobes",
+        "frontal-parietal-temporal region",
+        "frontal-parietal-temporal-occipital lobe",
+        "frontal-parietal-temporal-occipital lobes",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal-parietal lobe",
+        "frontal-temporal-parietal-insular",
+        "frontal-temporal-parietal-occipital lobes",
+        "frontoparietal",
+        "frontoparietal lobe",
+        "frontoparietal lobes",
+        "frontoparietal region",
+        "frontoparietal regions",
+        "occipital-parietal lobe",
+        "occipito-parietal lobe",
+        "occipitoparietal",
+        "occipitoparietal lobe",
+        "parietal and occipital lobes",
+        "parietal and temporal lobes",
+        "parietal lobe",
+        "parietal lobes",
+        "parietal-occipital lobe",
+        "parietal-occipital lobes",
+        "parietal-occipital-temporal lobe",
+        "parietal-temporal lobe",
+        "parietal-temporal-occipital lobes",
+        "parieto-occipital",
+        "parieto-occipital lobe",
+        "parieto-occipital lobes",
+        "parieto-occipital region",
+        "parieto-occipito-temporal lobe",
+        "parietotemporal region",
+        "temporal and parietal lobes",
+        "temporal parietal lobe",
+        "temporal-parietal lobe"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "temporal_lobe",
+      "name_zh": "颞叶",
+      "kind": "lobe",
+      "scope": "brain",
+      "alias_patterns": [
+        "temporal lobes?",
+        "temporal regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "cerebral_hemisphere",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 248,
+      "observed_aliases": [
+        "frontal and temporal lobes",
+        "frontal parietal temporal insular lobes",
+        "frontal temporal",
+        "frontal temporal lobe",
+        "frontal temporal parietal lobes",
+        "frontal temporal region",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-occipital-temporal lobe",
+        "frontal-parietal-occipital-temporal lobes",
+        "frontal-parietal-temporal lobe",
+        "frontal-parietal-temporal lobes",
+        "frontal-parietal-temporal region",
+        "frontal-parietal-temporal-occipital lobe",
+        "frontal-parietal-temporal-occipital lobes",
+        "frontal-parietal-temporal-occipital region",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal",
+        "frontal-temporal lobe",
+        "frontal-temporal lobes",
+        "frontal-temporal region",
+        "frontal-temporal-insular",
+        "frontal-temporal-insular lobe",
+        "frontal-temporal-insular lobes",
+        "frontal-temporal-insular region",
+        "frontal-temporal-occipital lobe",
+        "frontal-temporal-occipital lobes",
+        "frontal-temporal-parietal lobe",
+        "frontal-temporal-parietal-insular",
+        "frontal-temporal-parietal-occipital lobes",
+        "fronto-temporo-occipital lobes",
+        "frontotemporal",
+        "frontotemporal lobe",
+        "frontotemporal region",
+        "insular temporal lobe",
+        "insular-temporal lobe",
+        "occipital temporal lobe",
+        "occipital-temporal lobe",
+        "occipital-temporal lobes",
+        "occipito-temporal lobe",
+        "occipito-temporal lobes",
+        "occipitotemporal lobe",
+        "occipitotemporal lobes",
+        "parietal and temporal lobes",
+        "parietal temporal lobe",
+        "parietal-occipital-temporal lobe",
+        "parietal-temporal lobe",
+        "parietal-temporal-occipital lobes",
+        "parieto-occipito-temporal lobe",
+        "parietotemporal region",
+        "temporal and insular lobes",
+        "temporal and occipital lobes",
+        "temporal and parietal lobes",
+        "temporal insular lobe",
+        "temporal insular lobes",
+        "temporal lobe",
+        "temporal lobes",
+        "temporal parietal lobe",
+        "temporal region",
+        "temporal regions",
+        "temporal-insular lobe",
+        "temporal-occipital insular lobe",
+        "temporal-occipital lobe",
+        "temporal-occipital lobes",
+        "temporal-occipital region",
+        "temporal-occipital-parietal lobe",
+        "temporal-occipital-parietal lobes",
+        "temporal-parietal lobe",
+        "temporo-occipital",
+        "temporo-occipital lobes"
+      ],
+      "brain_training_observed_aliases": [
+        "frontal and temporal lobes",
+        "frontal parietal temporal insular lobes",
+        "frontal temporal",
+        "frontal temporal lobe",
+        "frontal temporal parietal lobes",
+        "frontal temporal region",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-occipital-temporal lobes",
+        "frontal-parietal-temporal lobe",
+        "frontal-parietal-temporal lobes",
+        "frontal-parietal-temporal region",
+        "frontal-parietal-temporal-occipital lobe",
+        "frontal-parietal-temporal-occipital lobes",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal",
+        "frontal-temporal lobe",
+        "frontal-temporal region",
+        "frontal-temporal-insular",
+        "frontal-temporal-insular lobe",
+        "frontal-temporal-insular lobes",
+        "frontal-temporal-insular region",
+        "frontal-temporal-occipital lobe",
+        "frontal-temporal-occipital lobes",
+        "frontal-temporal-parietal lobe",
+        "frontal-temporal-parietal-insular",
+        "frontal-temporal-parietal-occipital lobes",
+        "frontotemporal lobe",
+        "frontotemporal region",
+        "insular temporal lobe",
+        "insular-temporal lobe",
+        "occipital-temporal lobe",
+        "occipital-temporal lobes",
+        "occipito-temporal lobe",
+        "occipitotemporal lobe",
+        "occipitotemporal lobes",
+        "parietal and temporal lobes",
+        "parietal-occipital-temporal lobe",
+        "parietal-temporal lobe",
+        "parietal-temporal-occipital lobes",
+        "parieto-occipito-temporal lobe",
+        "parietotemporal region",
+        "temporal and insular lobes",
+        "temporal and occipital lobes",
+        "temporal and parietal lobes",
+        "temporal insular lobe",
+        "temporal lobe",
+        "temporal lobes",
+        "temporal parietal lobe",
+        "temporal region",
+        "temporal regions",
+        "temporal-insular lobe",
+        "temporal-occipital insular lobe",
+        "temporal-occipital lobe",
+        "temporal-parietal lobe",
+        "temporo-occipital",
+        "temporo-occipital lobes"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "occipital_lobe",
+      "name_zh": "枕叶",
+      "kind": "lobe",
+      "scope": "brain",
+      "alias_patterns": [
+        "occipital lobes?",
+        "occipital regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "cerebral_hemisphere",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 207,
+      "observed_aliases": [
+        "frontal and occipital lobe",
+        "frontal and occipital lobes",
+        "frontal parietal occipital lobe",
+        "frontal-occipital lobe",
+        "frontal-occipital lobes",
+        "frontal-parietal-occipital lobe",
+        "frontal-parietal-occipital lobes",
+        "frontal-parietal-occipital region",
+        "frontal-parietal-occipital-insular lobes",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-occipital-temporal lobe",
+        "frontal-parietal-occipital-temporal lobes",
+        "frontal-parietal-temporal-occipital lobe",
+        "frontal-parietal-temporal-occipital lobes",
+        "frontal-parietal-temporal-occipital region",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal-occipital lobe",
+        "frontal-temporal-occipital lobes",
+        "frontal-temporal-parietal-occipital lobes",
+        "fronto-occipital lobes",
+        "fronto-temporo-occipital lobes",
+        "occipital lobe",
+        "occipital lobes",
+        "occipital region",
+        "occipital regions",
+        "occipital temporal lobe",
+        "occipital-parietal lobe",
+        "occipital-temporal lobe",
+        "occipital-temporal lobes",
+        "occipito-parietal lobe",
+        "occipito-temporal lobe",
+        "occipito-temporal lobes",
+        "occipitoparietal",
+        "occipitoparietal lobe",
+        "occipitotemporal lobe",
+        "occipitotemporal lobes",
+        "parietal and occipital lobes",
+        "parietal-occipital lobe",
+        "parietal-occipital lobes",
+        "parietal-occipital-temporal lobe",
+        "parietal-temporal-occipital lobes",
+        "parieto-occipital",
+        "parieto-occipital lobe",
+        "parieto-occipital lobes",
+        "parieto-occipital region",
+        "parieto-occipito-temporal lobe",
+        "temporal and occipital lobes",
+        "temporal-occipital insular lobe",
+        "temporal-occipital lobe",
+        "temporal-occipital lobes",
+        "temporal-occipital region",
+        "temporal-occipital-parietal lobe",
+        "temporal-occipital-parietal lobes",
+        "temporo-occipital",
+        "temporo-occipital lobes"
+      ],
+      "brain_training_observed_aliases": [
+        "frontal and occipital lobe",
+        "frontal and occipital lobes",
+        "frontal parietal occipital lobe",
+        "frontal-occipital lobe",
+        "frontal-occipital lobes",
+        "frontal-parietal-occipital lobe",
+        "frontal-parietal-occipital lobes",
+        "frontal-parietal-occipital-insular lobes",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-occipital-temporal lobes",
+        "frontal-parietal-temporal-occipital lobe",
+        "frontal-parietal-temporal-occipital lobes",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal-occipital lobe",
+        "frontal-temporal-occipital lobes",
+        "frontal-temporal-parietal-occipital lobes",
+        "fronto-occipital lobes",
+        "occipital lobe",
+        "occipital lobes",
+        "occipital region",
+        "occipital-parietal lobe",
+        "occipital-temporal lobe",
+        "occipital-temporal lobes",
+        "occipito-parietal lobe",
+        "occipito-temporal lobe",
+        "occipitoparietal",
+        "occipitoparietal lobe",
+        "occipitotemporal lobe",
+        "occipitotemporal lobes",
+        "parietal and occipital lobes",
+        "parietal-occipital lobe",
+        "parietal-occipital lobes",
+        "parietal-occipital-temporal lobe",
+        "parietal-temporal-occipital lobes",
+        "parieto-occipital",
+        "parieto-occipital lobe",
+        "parieto-occipital lobes",
+        "parieto-occipital region",
+        "parieto-occipito-temporal lobe",
+        "temporal and occipital lobes",
+        "temporal-occipital insular lobe",
+        "temporal-occipital lobe",
+        "temporo-occipital",
+        "temporo-occipital lobes"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "insula",
+      "name_zh": "岛叶",
+      "kind": "region",
+      "scope": "brain",
+      "alias_patterns": [
+        "insula",
+        "insular lobes?",
+        "insular regions?",
+        "insular cortex"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "cerebral_hemisphere",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 63,
+      "observed_aliases": [
+        "frontal insular lobe",
+        "frontal parietal temporal insular lobes",
+        "frontal-parietal-occipital-insular lobes",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal-insular",
+        "frontal-temporal-insular lobe",
+        "frontal-temporal-insular lobes",
+        "frontal-temporal-insular region",
+        "frontal-temporal-parietal-insular",
+        "insula",
+        "insular and frontal-parietal",
+        "insular cortex",
+        "insular lobe",
+        "insular lobes",
+        "insular region",
+        "insular regions",
+        "insular temporal lobe",
+        "insular-temporal lobe",
+        "temporal and insular lobes",
+        "temporal insular lobe",
+        "temporal insular lobes",
+        "temporal-insular lobe",
+        "temporal-occipital insular lobe"
+      ],
+      "brain_training_observed_aliases": [
+        "frontal parietal temporal insular lobes",
+        "frontal-parietal-occipital-insular lobes",
+        "frontal-parietal-occipital-temporal insular lobes",
+        "frontal-parietal-temporal-occipital-insular lobes",
+        "frontal-temporal-insular",
+        "frontal-temporal-insular lobe",
+        "frontal-temporal-insular lobes",
+        "frontal-temporal-insular region",
+        "frontal-temporal-parietal-insular",
+        "insula",
+        "insular cortex",
+        "insular lobe",
+        "insular lobes",
+        "insular region",
+        "insular regions",
+        "insular temporal lobe",
+        "insular-temporal lobe",
+        "temporal and insular lobes",
+        "temporal insular lobe",
+        "temporal-insular lobe",
+        "temporal-occipital insular lobe"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "basal_ganglia",
+      "name_zh": "基底节",
+      "kind": "region_group",
+      "scope": "brain",
+      "alias_patterns": [
+        "basal ganglia",
+        "basal ganglionic regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "cerebral_hemisphere",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 98,
+      "observed_aliases": [
+        "basal ganglia"
+      ],
+      "brain_training_observed_aliases": [
+        "basal ganglia"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "thalamus",
+      "name_zh": "丘脑",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "thalamus",
+        "thalami",
+        "thalamic regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "brain",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 44,
+      "observed_aliases": [
+        "thalami",
+        "thalamus"
+      ],
+      "brain_training_observed_aliases": [
+        "thalami",
+        "thalamus"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "caudate",
+      "name_zh": "尾状核",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "caudate nucleus",
+        "caudate nuclei",
+        "caudate"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "basal_ganglia",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "putamen",
+      "name_zh": "壳核",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "putamen"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "basal_ganglia",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "globus_pallidus",
+      "name_zh": "苍白球",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "globus pallidus",
+        "pallidum"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "basal_ganglia",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "internal_capsule",
+      "name_zh": "内囊",
+      "kind": "white_matter_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "internal capsules?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 2,
+      "observed_aliases": [
+        "internal capsule"
+      ],
+      "brain_training_observed_aliases": [
+        "internal capsule"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "external_capsule",
+      "name_zh": "外囊",
+      "kind": "white_matter_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "external capsules?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 24,
+      "observed_aliases": [
+        "external capsule"
+      ],
+      "brain_training_observed_aliases": [
+        "external capsule"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "corona_radiata",
+      "name_zh": "放射冠",
+      "kind": "white_matter_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "corona radiata"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 2,
+      "observed_aliases": [
+        "corona radiata"
+      ],
+      "brain_training_observed_aliases": [
+        "corona radiata"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "centrum_semiovale",
+      "name_zh": "半卵圆中心",
+      "kind": "white_matter_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "centrum semiovale",
+        "centrum semiovales",
+        "semioval centers?",
+        "semioval centres?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 2,
+      "observed_aliases": [
+        "centrum semiovale"
+      ],
+      "brain_training_observed_aliases": [
+        "centrum semiovale"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "corpus_callosum",
+      "name_zh": "胼胝体",
+      "kind": "white_matter_structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "corpus callosum",
+        "callosal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 34,
+      "observed_aliases": [
+        "corpus callosum"
+      ],
+      "brain_training_observed_aliases": [
+        "corpus callosum"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "hippocampus",
+      "name_zh": "海马",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "hippocampus",
+        "hippocampi",
+        "hippocampal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 10,
+      "observed_aliases": [
+        "hippocampal",
+        "hippocampus"
+      ],
+      "brain_training_observed_aliases": [
+        "hippocampal",
+        "hippocampus"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "cingulate_gyrus",
+      "name_zh": "扣带回",
+      "kind": "cortical_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "cingulate gyrus",
+        "cingulate gyri",
+        "cingulate cortex"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 1,
+      "observed_aliases": [
+        "cingulate gyrus"
+      ],
+      "brain_training_observed_aliases": [
+        "cingulate gyrus"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "precentral_gyrus",
+      "name_zh": "中央前回",
+      "kind": "cortical_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "precentral gyrus",
+        "precentral gyri"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "postcentral_gyrus",
+      "name_zh": "中央后回",
+      "kind": "cortical_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "postcentral gyrus",
+        "postcentral gyri"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "brainstem",
+      "name_zh": "脑干",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "brainstem",
+        "brain stem"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "brain",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 81,
+      "observed_aliases": [
+        "brain stem",
+        "brainstem"
+      ],
+      "brain_training_observed_aliases": [
+        "brain stem",
+        "brainstem"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "midbrain",
+      "name_zh": "中脑",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "midbrain"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "brainstem",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 5,
+      "observed_aliases": [
+        "midbrain"
+      ],
+      "brain_training_observed_aliases": [
+        "midbrain"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "pons",
+      "name_zh": "脑桥",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "pons",
+        "pontine"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "brainstem",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 10,
+      "observed_aliases": [
+        "pons",
+        "pontine"
+      ],
+      "brain_training_observed_aliases": [
+        "pons",
+        "pontine"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "medulla",
+      "name_zh": "延髓",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "medulla oblongata"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "brainstem",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 1,
+      "observed_aliases": [
+        "medulla oblongata"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "cerebellum",
+      "name_zh": "小脑",
+      "kind": "region",
+      "scope": "brain",
+      "alias_patterns": [
+        "cerebellum",
+        "cerebellar hemispheres?",
+        "cerebellar regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "brain",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 179,
+      "observed_aliases": [
+        "cerebellar hemisphere",
+        "cerebellar hemispheres",
+        "cerebellar region",
+        "cerebellum"
+      ],
+      "brain_training_observed_aliases": [
+        "cerebellar hemisphere",
+        "cerebellar hemispheres",
+        "cerebellum"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "cerebellar_vermis",
+      "name_zh": "小脑蚓部",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "cerebellar vermis",
+        "vermis of the cerebellum",
+        "vermis"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "cerebellum",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 16,
+      "observed_aliases": [
+        "cerebellar vermis",
+        "vermis",
+        "vermis of the cerebellum"
+      ],
+      "brain_training_observed_aliases": [
+        "cerebellar vermis",
+        "vermis",
+        "vermis of the cerebellum"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "cerebellopontine_angle",
+      "name_zh": "桥小脑角区",
+      "kind": "space",
+      "scope": "brain",
+      "alias_patterns": [
+        "cerebellopontine angle(?: regions?)?",
+        "cerebellopontine regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 20,
+      "observed_aliases": [
+        "cerebellopontine angle",
+        "cerebellopontine angle region"
+      ],
+      "brain_training_observed_aliases": [
+        "cerebellopontine angle",
+        "cerebellopontine angle region"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "cerebral_white_matter",
+      "name_zh": "大脑白质",
+      "kind": "tissue",
+      "scope": "brain",
+      "alias_patterns": [
+        "cerebral white matter",
+        "white matter"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 8,
+      "observed_aliases": [
+        "cerebral white matter",
+        "white matter"
+      ],
+      "brain_training_observed_aliases": [
+        "cerebral white matter",
+        "white matter"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "periventricular_region",
+      "name_zh": "脑室周围区",
+      "kind": "relative_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "periventricular(?: white matter| regions?)?",
+        "around the (?:lateral )?ventricles?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 79,
+      "observed_aliases": [
+        "around the lateral ventricle",
+        "around the lateral ventricles",
+        "around the ventricles",
+        "periventricular",
+        "periventricular region",
+        "periventricular white matter"
+      ],
+      "brain_training_observed_aliases": [
+        "around the lateral ventricle",
+        "around the lateral ventricles",
+        "around the ventricles",
+        "periventricular",
+        "periventricular region",
+        "periventricular white matter"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "subcortical_region",
+      "name_zh": "皮层下区",
+      "kind": "relative_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "subcortical(?: white matter| regions?)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "deep_white_matter",
+      "name_zh": "深部白质",
+      "kind": "tissue_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "deep white matter"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "cerebral_cortex",
+      "name_zh": "大脑皮层",
+      "kind": "tissue_region",
+      "scope": "brain",
+      "alias_patterns": [
+        "cerebral cortex",
+        "cortical regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "lateral_ventricle",
+      "name_zh": "侧脑室",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "lateral ventricles?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "ventricular_system",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 293,
+      "observed_aliases": [
+        "lateral ventricle",
+        "lateral ventricles"
+      ],
+      "brain_training_observed_aliases": [
+        "lateral ventricle",
+        "lateral ventricles"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "third_ventricle",
+      "name_zh": "第三脑室",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "third ventricle",
+        "3rd ventricle"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "ventricular_system",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 2,
+      "observed_aliases": [
+        "third ventricle"
+      ],
+      "brain_training_observed_aliases": [
+        "third ventricle"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "fourth_ventricle",
+      "name_zh": "第四脑室",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "fourth ventricle",
+        "4th ventricle"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "ventricular_system",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 3,
+      "observed_aliases": [
+        "fourth ventricle"
+      ],
+      "brain_training_observed_aliases": [
+        "fourth ventricle"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "ventricular_system",
+      "name_zh": "脑室系统",
+      "kind": "structure_group",
+      "scope": "brain",
+      "alias_patterns": [
+        "ventricular system",
+        "cerebral ventricles?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 3,
+      "observed_aliases": [
+        "cerebral ventricles"
+      ],
+      "brain_training_observed_aliases": [
+        "cerebral ventricles"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "frontal_horn",
+      "name_zh": "侧脑室额角",
+      "kind": "structure_part",
+      "scope": "brain",
+      "alias_patterns": [
+        "frontal horns?",
+        "anterior horns? of the lateral ventricles?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "lateral_ventricle",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 9,
+      "observed_aliases": [
+        "anterior horns of the lateral ventricles",
+        "frontal horn",
+        "frontal horns"
+      ],
+      "brain_training_observed_aliases": [
+        "anterior horns of the lateral ventricles",
+        "frontal horn",
+        "frontal horns"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "temporal_horn",
+      "name_zh": "侧脑室颞角",
+      "kind": "structure_part",
+      "scope": "brain",
+      "alias_patterns": [
+        "temporal horns?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "lateral_ventricle",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "occipital_horn",
+      "name_zh": "侧脑室枕角",
+      "kind": "structure_part",
+      "scope": "brain",
+      "alias_patterns": [
+        "occipital horns?",
+        "posterior horns? of the lateral ventricles?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "lateral_ventricle",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 7,
+      "observed_aliases": [
+        "posterior horn of the lateral ventricle",
+        "posterior horns of the lateral ventricles"
+      ],
+      "brain_training_observed_aliases": [
+        "posterior horn of the lateral ventricle",
+        "posterior horns of the lateral ventricles"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "midline",
+      "name_zh": "中线结构",
+      "kind": "spatial_reference",
+      "scope": "brain",
+      "alias_patterns": [
+        "midline structures?",
+        "midline"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 1000,
+      "observed_aliases": [
+        "midline",
+        "midline structure",
+        "midline structures"
+      ],
+      "brain_training_observed_aliases": [
+        "midline",
+        "midline structure",
+        "midline structures"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "falx",
+      "name_zh": "大脑镰",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "falx cerebri",
+        "falx"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 25,
+      "observed_aliases": [
+        "falx",
+        "falx cerebri"
+      ],
+      "brain_training_observed_aliases": [
+        "falx",
+        "falx cerebri"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "tentorium",
+      "name_zh": "小脑幕",
+      "kind": "structure",
+      "scope": "brain",
+      "alias_patterns": [
+        "tentorium cerebelli",
+        "tentorium",
+        "tentorial"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 6,
+      "observed_aliases": [
+        "tentorium"
+      ],
+      "brain_training_observed_aliases": [
+        "tentorium"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "meninges",
+      "name_zh": "脑膜",
+      "kind": "structure_group",
+      "scope": "brain",
+      "alias_patterns": [
+        "meninges",
+        "dura mater",
+        "dural"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 23,
+      "observed_aliases": [
+        "dural",
+        "meninges"
+      ],
+      "brain_training_observed_aliases": [
+        "dural",
+        "meninges"
+      ],
+      "needs_context_review": true
+    },
+    {
+      "id": "anterior_cranial_fossa",
+      "name_zh": "前颅窝",
+      "kind": "space",
+      "scope": "head",
+      "alias_patterns": [
+        "anterior cranial fossa"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 5,
+      "observed_aliases": [
+        "anterior cranial fossa"
+      ],
+      "brain_training_observed_aliases": [
+        "anterior cranial fossa"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "middle_cranial_fossa",
+      "name_zh": "中颅窝",
+      "kind": "space",
+      "scope": "head",
+      "alias_patterns": [
+        "middle cranial fossa"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 4,
+      "observed_aliases": [
+        "middle cranial fossa"
+      ],
+      "brain_training_observed_aliases": [
+        "middle cranial fossa"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "posterior_cranial_fossa",
+      "name_zh": "后颅窝",
+      "kind": "space",
+      "scope": "head",
+      "alias_patterns": [
+        "posterior cranial fossa"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 1,
+      "observed_aliases": [
+        "posterior cranial fossa"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "sella",
+      "name_zh": "蝶鞍区",
+      "kind": "region",
+      "scope": "head",
+      "alias_patterns": [
+        "sella turcica",
+        "sellar region",
+        "suprasellar region"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 705,
+      "observed_aliases": [
+        "sella turcica",
+        "sellar region",
+        "suprasellar region"
+      ],
+      "brain_training_observed_aliases": [
+        "suprasellar region"
+      ],
+      "needs_context_review": true
+    },
+    {
+      "id": "frontal_bone",
+      "name_zh": "额骨",
+      "kind": "bone",
+      "scope": "head",
+      "alias_patterns": [
+        "frontal bone"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "skull",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 9,
+      "observed_aliases": [
+        "frontal bone"
+      ],
+      "brain_training_observed_aliases": [
+        "frontal bone"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "parietal_bone",
+      "name_zh": "顶骨",
+      "kind": "bone",
+      "scope": "head",
+      "alias_patterns": [
+        "parietal bone"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "skull",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 14,
+      "observed_aliases": [
+        "parietal bone"
+      ],
+      "brain_training_observed_aliases": [
+        "parietal bone"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "temporal_bone",
+      "name_zh": "颞骨",
+      "kind": "bone",
+      "scope": "head",
+      "alias_patterns": [
+        "temporal bone"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "skull",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 3,
+      "observed_aliases": [
+        "temporal bone"
+      ],
+      "brain_training_observed_aliases": [
+        "temporal bone"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "occipital_bone",
+      "name_zh": "枕骨",
+      "kind": "bone",
+      "scope": "head",
+      "alias_patterns": [
+        "occipital bone"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "skull",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 3,
+      "observed_aliases": [
+        "occipital bone"
+      ],
+      "brain_training_observed_aliases": [
+        "occipital bone"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "skull",
+      "name_zh": "颅骨",
+      "kind": "bone_group",
+      "scope": "head",
+      "alias_patterns": [
+        "skull bones?",
+        "calvarium",
+        "calvarial"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 23,
+      "observed_aliases": [
+        "calvarial",
+        "calvarium",
+        "skull bones"
+      ],
+      "brain_training_observed_aliases": [
+        "calvarial",
+        "calvarium"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "skull_base",
+      "name_zh": "颅底",
+      "kind": "bone_region",
+      "scope": "head",
+      "alias_patterns": [
+        "skull base",
+        "base of (?:the )?skull"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "skull",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 781,
+      "observed_aliases": [
+        "skull base"
+      ],
+      "brain_training_observed_aliases": [
+        "skull base"
+      ],
+      "needs_context_review": false
+    },
+    {
+      "id": "clivus",
+      "name_zh": "斜坡",
+      "kind": "bone_region",
+      "scope": "head",
+      "alias_patterns": [
+        "clivus",
+        "clival"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 335,
+      "observed_aliases": [
+        "clival",
+        "clivus"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "petrous_apex",
+      "name_zh": "岩尖",
+      "kind": "bone_region",
+      "scope": "head",
+      "alias_patterns": [
+        "petrous apex",
+        "petrous apices"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 296,
+      "observed_aliases": [
+        "petrous apex",
+        "petrous apices"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "nasopharynx",
+      "name_zh": "鼻咽",
+      "kind": "organ_region",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "nasopharynx",
+        "nasopharyngeal (?:cavity|lumen|region)"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 90,
+      "observed_aliases": [
+        "nasopharyngeal lumen",
+        "nasopharynx"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "nasopharyngeal_wall",
+      "name_zh": "鼻咽壁",
+      "kind": "organ_wall",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "nasopharyngeal (?:mucosa|wall|walls)"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "nasopharynx",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 71,
+      "observed_aliases": [
+        "nasopharyngeal wall",
+        "nasopharyngeal walls"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "pharyngeal_recess",
+      "name_zh": "咽隐窝",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "pharyngeal recess(?:es)?",
+        "fossa of rosenm[uü]ller",
+        "rosenm[uü]ller(?:'s)? fossa"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 757,
+      "observed_aliases": [
+        "pharyngeal recess",
+        "pharyngeal recesses"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "torus_tubarius",
+      "name_zh": "咽鼓管圆枕",
+      "kind": "structure",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "torus tubarius",
+        "tubal torus",
+        "tubal tori"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "eustachian_tube",
+      "name_zh": "咽鼓管",
+      "kind": "structure",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "eustachian tubes?",
+        "auditory tubes?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "oropharynx",
+      "name_zh": "口咽",
+      "kind": "organ_region",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "oropharynx",
+        "oropharyngeal (?:wall|walls|region)"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 118,
+      "observed_aliases": [
+        "oropharyngeal wall",
+        "oropharyngeal walls",
+        "oropharynx"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "hypopharynx",
+      "name_zh": "下咽",
+      "kind": "organ_region",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "hypopharynx",
+        "hypopharyngeal (?:wall|walls|region)"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 21,
+      "observed_aliases": [
+        "hypopharyngeal walls",
+        "hypopharynx"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "parapharyngeal_space",
+      "name_zh": "咽旁间隙",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "parapharyngeal (?:fat )?spaces?",
+        "parapharyngeal regions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 779,
+      "observed_aliases": [
+        "parapharyngeal fat space",
+        "parapharyngeal fat spaces",
+        "parapharyngeal region",
+        "parapharyngeal regions",
+        "parapharyngeal space",
+        "parapharyngeal spaces"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "retropharyngeal_space",
+      "name_zh": "咽后间隙",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "retropharyngeal spaces?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 109,
+      "observed_aliases": [
+        "retropharyngeal space",
+        "retropharyngeal spaces"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "retropharyngeal_nodes",
+      "name_zh": "咽后淋巴结",
+      "kind": "node_group",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "retropharyngeal (?:lymph )?nodes?",
+        "retropharyngeal lymphadenopathy"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 606,
+      "observed_aliases": [
+        "retropharyngeal lymph node",
+        "retropharyngeal lymph nodes",
+        "retropharyngeal lymphadenopathy",
+        "retropharyngeal nodes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "cervical_nodes",
+      "name_zh": "颈部淋巴结",
+      "kind": "node_group",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "cervical (?:lymph )?nodes?",
+        "cervical lymphadenopathy",
+        "neck lymph nodes?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 307,
+      "observed_aliases": [
+        "cervical lymph nodes",
+        "cervical lymphadenopathy"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "supraclavicular_nodes",
+      "name_zh": "锁骨上淋巴结",
+      "kind": "node_group",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "supraclavicular (?:lymph )?nodes?",
+        "supraclavicular lymphadenopathy"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 8,
+      "observed_aliases": [
+        "supraclavicular lymph nodes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "parotid_gland",
+      "name_zh": "腮腺",
+      "kind": "organ",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "parotid glands?",
+        "parotid"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 826,
+      "observed_aliases": [
+        "parotid",
+        "parotid gland",
+        "parotid glands",
+        "submandibular and parotid glands"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "submandibular_gland",
+      "name_zh": "颌下腺",
+      "kind": "organ",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "submandibular glands?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 822,
+      "observed_aliases": [
+        "submandibular and parotid glands",
+        "submandibular gland",
+        "submandibular glands"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "thyroid",
+      "name_zh": "甲状腺",
+      "kind": "organ",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "thyroid glands?",
+        "thyroid lobes?",
+        "thyroid"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 846,
+      "observed_aliases": [
+        "thyroid",
+        "thyroid gland",
+        "thyroid lobe",
+        "thyroid lobes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": true
+    },
+    {
+      "id": "larynx",
+      "name_zh": "喉",
+      "kind": "organ",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "larynx",
+        "laryngeal (?:wall|walls|region)"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 10,
+      "observed_aliases": [
+        "larynx"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "pyriform_sinus",
+      "name_zh": "梨状窝",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "pyriform sinus(?:es)?",
+        "piriform sinus(?:es)?",
+        "pyriform fossae"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 55,
+      "observed_aliases": [
+        "pyriform sinus",
+        "pyriform sinuses"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "epiglottis",
+      "name_zh": "会厌",
+      "kind": "structure",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "epiglottis",
+        "epiglottic"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 14,
+      "observed_aliases": [
+        "epiglottic"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "oral_cavity",
+      "name_zh": "口腔",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "oral cavity"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 3,
+      "observed_aliases": [
+        "oral cavity"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "tongue",
+      "name_zh": "舌",
+      "kind": "organ",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "tongue"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 1,
+      "observed_aliases": [
+        "tongue"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "palate",
+      "name_zh": "腭",
+      "kind": "structure_group",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "soft palate",
+        "hard palate",
+        "palate"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 6,
+      "observed_aliases": [
+        "hard palate",
+        "soft palate"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "tonsil",
+      "name_zh": "扁桃体",
+      "kind": "structure",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "palatine tonsils?",
+        "tonsils?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 17,
+      "observed_aliases": [
+        "palatine tonsil",
+        "palatine tonsils",
+        "tonsils"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "masticator_space",
+      "name_zh": "咀嚼肌间隙",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "masticator spaces?",
+        "masticatory spaces?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 310,
+      "observed_aliases": [
+        "masticator space",
+        "masticator spaces"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "pterygopalatine_fossa",
+      "name_zh": "翼腭窝",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "pterygopalatine fossa(?:e)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 651,
+      "observed_aliases": [
+        "pterygopalatine and infratemporal fossae",
+        "pterygopalatine fossa",
+        "pterygopalatine fossae"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "infratemporal_fossa",
+      "name_zh": "颞下窝",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "infratemporal fossa(?:e)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 392,
+      "observed_aliases": [
+        "infratemporal fossa",
+        "infratemporal fossae",
+        "pterygopalatine and infratemporal fossae"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "retromaxillary_space",
+      "name_zh": "上颌后间隙",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "retromaxillary (?:fat )?spaces?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 60,
+      "observed_aliases": [
+        "retromaxillary fat space",
+        "retromaxillary fat spaces",
+        "retromaxillary spaces"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "carotid_space",
+      "name_zh": "颈动脉间隙",
+      "kind": "space",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "carotid spaces?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "cavernous_sinus",
+      "name_zh": "海绵窦",
+      "kind": "venous_structure",
+      "scope": "head",
+      "alias_patterns": [
+        "cavernous sinus(?:es)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 805,
+      "observed_aliases": [
+        "cavernous sinus",
+        "cavernous sinuses"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "maxillary_sinus",
+      "name_zh": "上颌窦",
+      "kind": "air_sinus",
+      "scope": "head",
+      "alias_patterns": [
+        "maxillary sinus(?:es)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 522,
+      "observed_aliases": [
+        "maxillary and ethmoid sinus",
+        "maxillary and ethmoid sinuses",
+        "maxillary sinus",
+        "maxillary sinuses"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "ethmoid_sinus",
+      "name_zh": "筛窦",
+      "kind": "air_sinus",
+      "scope": "head",
+      "alias_patterns": [
+        "ethmoid(?:al)? sinus(?:es)?",
+        "ethmoid air cells?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 768,
+      "observed_aliases": [
+        "ethmoid air cells",
+        "ethmoid and sphenoid sinus",
+        "ethmoid and sphenoid sinuses",
+        "ethmoid sinus",
+        "ethmoid sinuses",
+        "maxillary and ethmoid sinus",
+        "maxillary and ethmoid sinuses"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "sphenoid_sinus",
+      "name_zh": "蝶窦",
+      "kind": "air_sinus",
+      "scope": "head",
+      "alias_patterns": [
+        "sphenoid(?:al)? sinus(?:es)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 701,
+      "observed_aliases": [
+        "ethmoid and sphenoid sinus",
+        "ethmoid and sphenoid sinuses",
+        "sphenoid sinus",
+        "sphenoid sinuses"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "frontal_sinus",
+      "name_zh": "额窦",
+      "kind": "air_sinus",
+      "scope": "head",
+      "alias_patterns": [
+        "frontal sinus(?:es)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 6,
+      "observed_aliases": [
+        "frontal sinus",
+        "frontal sinuses"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "paranasal_sinus",
+      "name_zh": "鼻旁窦",
+      "kind": "air_sinus_group",
+      "scope": "head",
+      "alias_patterns": [
+        "paranasal sinus(?:es)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 78,
+      "observed_aliases": [
+        "paranasal sinus",
+        "paranasal sinuses"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "nasal_cavity",
+      "name_zh": "鼻腔",
+      "kind": "space",
+      "scope": "head",
+      "alias_patterns": [
+        "nasal cavit(?:y|ies)"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 73,
+      "observed_aliases": [
+        "nasal cavities",
+        "nasal cavity"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "mastoid",
+      "name_zh": "乳突",
+      "kind": "bone_region",
+      "scope": "head",
+      "alias_patterns": [
+        "mastoid(?: air cells?| process(?:es)?)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 731,
+      "observed_aliases": [
+        "mastoid",
+        "mastoid air cells"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": true
+    },
+    {
+      "id": "orbit",
+      "name_zh": "眼眶",
+      "kind": "space",
+      "scope": "head",
+      "alias_patterns": [
+        "orbits?",
+        "orbital cavit(?:y|ies)"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 66,
+      "observed_aliases": [
+        "orbit",
+        "orbits"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "orbital_apex",
+      "name_zh": "眶尖",
+      "kind": "space",
+      "scope": "head",
+      "alias_patterns": [
+        "orbital apex",
+        "orbital apices"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 5,
+      "observed_aliases": [
+        "orbital apex"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "mandible",
+      "name_zh": "下颌骨",
+      "kind": "bone",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "mandible",
+        "mandibular bone"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "maxilla",
+      "name_zh": "上颌骨",
+      "kind": "bone",
+      "scope": "head",
+      "alias_patterns": [
+        "maxilla",
+        "maxillary bone"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "longus_capitis",
+      "name_zh": "头长肌",
+      "kind": "muscle",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "longus capitis(?: muscles?)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 623,
+      "observed_aliases": [
+        "longus capitis",
+        "longus capitis muscle",
+        "longus capitis muscles"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "longus_colli",
+      "name_zh": "颈长肌",
+      "kind": "muscle",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "longus colli(?: muscles?)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "pterygoid_muscle",
+      "name_zh": "翼肌群",
+      "kind": "muscle_group",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "(?:medial |lateral )?pterygoid muscles?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 383,
+      "observed_aliases": [
+        "lateral pterygoid muscle",
+        "lateral pterygoid muscles",
+        "medial pterygoid muscle",
+        "medial pterygoid muscles"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "masseter",
+      "name_zh": "咬肌",
+      "kind": "muscle",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "masseter(?: muscles?)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 2,
+      "observed_aliases": [
+        "masseter",
+        "masseter muscle",
+        "masseter muscles"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "sternocleidomastoid",
+      "name_zh": "胸锁乳突肌",
+      "kind": "muscle",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "sternocleidomastoid(?: muscles?)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 1,
+      "observed_aliases": [
+        "sternocleidomastoid muscle"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "internal_carotid_artery",
+      "name_zh": "颈内动脉",
+      "kind": "vessel",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "internal carotid arter(?:y|ies)"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 11,
+      "observed_aliases": [
+        "internal carotid arteries",
+        "internal carotid artery"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "internal_jugular_vein",
+      "name_zh": "颈内静脉",
+      "kind": "vessel",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "internal jugular veins?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 3,
+      "observed_aliases": [
+        "internal jugular vein"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "lung",
+      "name_zh": "肺",
+      "kind": "organ",
+      "scope": "thorax",
+      "alias_patterns": [
+        "lungs?",
+        "pulmonary parenchyma",
+        "lung fields?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 125,
+      "observed_aliases": [
+        "lung",
+        "lung field",
+        "lung fields",
+        "lungs"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "lung_upper_lobe",
+      "name_zh": "肺上叶（侧别另存）",
+      "kind": "lobe",
+      "scope": "thorax",
+      "alias_patterns": [
+        "upper lobes?(?: of (?:the )?(?:left |right )?lungs?)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "lung",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 93,
+      "observed_aliases": [
+        "upper lobe",
+        "upper lobes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": true
+    },
+    {
+      "id": "lung_middle_lobe",
+      "name_zh": "肺中叶（侧别另存）",
+      "kind": "lobe",
+      "scope": "thorax",
+      "alias_patterns": [
+        "middle lobes?(?: of (?:the )?lungs?)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "lung",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 65,
+      "observed_aliases": [
+        "middle lobe",
+        "middle lobes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": true
+    },
+    {
+      "id": "lung_lower_lobe",
+      "name_zh": "肺下叶（侧别另存）",
+      "kind": "lobe",
+      "scope": "thorax",
+      "alias_patterns": [
+        "lower lobes?(?: of (?:the )?(?:left |right )?lungs?)?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "lung",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 81,
+      "observed_aliases": [
+        "lower lobe",
+        "lower lobes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": true
+    },
+    {
+      "id": "lingula",
+      "name_zh": "肺舌段",
+      "kind": "organ_part",
+      "scope": "thorax",
+      "alias_patterns": [
+        "lingula",
+        "lingular segment"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 39,
+      "observed_aliases": [
+        "lingula",
+        "lingular segment"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "mediastinum",
+      "name_zh": "纵隔",
+      "kind": "region",
+      "scope": "thorax",
+      "alias_patterns": [
+        "mediastinum",
+        "mediastinal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 115,
+      "observed_aliases": [
+        "mediastinal",
+        "mediastinum"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "anterior_mediastinum",
+      "name_zh": "前纵隔",
+      "kind": "region",
+      "scope": "thorax",
+      "alias_patterns": [
+        "anterior mediastinum",
+        "anterior mediastinal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "mediastinum",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 153,
+      "observed_aliases": [
+        "anterior mediastinal",
+        "anterior mediastinum"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "anterosuperior_mediastinum",
+      "name_zh": "前上纵隔",
+      "kind": "region",
+      "scope": "thorax",
+      "alias_patterns": [
+        "anterosuperior mediastinum",
+        "anterosuperior mediastinal",
+        "anterior superior mediastinum"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "mediastinum",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 60,
+      "observed_aliases": [
+        "anterosuperior mediastinal",
+        "anterosuperior mediastinum"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "middle_mediastinum",
+      "name_zh": "中纵隔",
+      "kind": "region",
+      "scope": "thorax",
+      "alias_patterns": [
+        "middle mediastinum",
+        "middle mediastinal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "mediastinum",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 16,
+      "observed_aliases": [
+        "middle mediastinal",
+        "middle mediastinum"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "posterior_mediastinum",
+      "name_zh": "后纵隔",
+      "kind": "region",
+      "scope": "thorax",
+      "alias_patterns": [
+        "posterior mediastinum",
+        "posterior mediastinal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "mediastinum",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 1,
+      "observed_aliases": [
+        "posterior mediastinal"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "superior_mediastinum",
+      "name_zh": "上纵隔",
+      "kind": "region",
+      "scope": "thorax",
+      "alias_patterns": [
+        "superior mediastinum",
+        "superior mediastinal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "mediastinum",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 1,
+      "observed_aliases": [
+        "superior mediastinum"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "thymus",
+      "name_zh": "胸腺",
+      "kind": "organ",
+      "scope": "thorax",
+      "alias_patterns": [
+        "thymus",
+        "thymic tissue",
+        "thymic gland"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 2,
+      "observed_aliases": [
+        "thymic tissue"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "pericardium",
+      "name_zh": "心包",
+      "kind": "structure",
+      "scope": "thorax",
+      "alias_patterns": [
+        "pericardium",
+        "pericardial"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 54,
+      "observed_aliases": [
+        "pericardial",
+        "pericardium"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "pleura",
+      "name_zh": "胸膜",
+      "kind": "structure",
+      "scope": "thorax",
+      "alias_patterns": [
+        "pleura",
+        "pleural thickening"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 223,
+      "observed_aliases": [
+        "pleura",
+        "pleural thickening"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "pleural_cavity",
+      "name_zh": "胸膜腔",
+      "kind": "space",
+      "scope": "thorax",
+      "alias_patterns": [
+        "pleural cavit(?:y|ies)",
+        "pleural spaces?",
+        "pleural effusions?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 230,
+      "observed_aliases": [
+        "pleural cavity",
+        "pleural effusion",
+        "pleural effusions"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": true
+    },
+    {
+      "id": "trachea",
+      "name_zh": "气管",
+      "kind": "organ",
+      "scope": "thorax",
+      "alias_patterns": [
+        "trachea",
+        "tracheal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 239,
+      "observed_aliases": [
+        "trachea",
+        "tracheal"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "bronchus",
+      "name_zh": "支气管",
+      "kind": "structure_group",
+      "scope": "thorax",
+      "alias_patterns": [
+        "bronchi",
+        "bronchus",
+        "bronchial branches?",
+        "bronchial"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 226,
+      "observed_aliases": [
+        "bronchi",
+        "bronchial",
+        "bronchial branches",
+        "bronchus"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "hilum",
+      "name_zh": "肺门",
+      "kind": "region",
+      "scope": "thorax",
+      "alias_patterns": [
+        "pulmonary hilum",
+        "pulmonary hila",
+        "hilar",
+        "hilum of the lung"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 69,
+      "observed_aliases": [
+        "hilar"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": true
+    },
+    {
+      "id": "hilar_nodes",
+      "name_zh": "肺门淋巴结",
+      "kind": "node_group",
+      "scope": "thorax",
+      "alias_patterns": [
+        "hilar (?:lymph )?nodes?",
+        "hilar lymphadenopathy"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 161,
+      "observed_aliases": [
+        "hilar lymph node",
+        "hilar lymph nodes",
+        "hilar lymphadenopathy",
+        "hilar or mediastinal lymphadenopathy"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "mediastinal_nodes",
+      "name_zh": "纵隔淋巴结",
+      "kind": "node_group",
+      "scope": "thorax",
+      "alias_patterns": [
+        "mediastinal (?:lymph )?nodes?",
+        "mediastinal lymphadenopathy"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 120,
+      "observed_aliases": [
+        "hilar or mediastinal lymphadenopathy",
+        "mediastinal lymph nodes",
+        "mediastinal lymphadenopathy"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "subcarinal_nodes",
+      "name_zh": "隆突下淋巴结",
+      "kind": "node_group",
+      "scope": "thorax",
+      "alias_patterns": [
+        "subcarinal (?:lymph )?nodes?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 8,
+      "observed_aliases": [
+        "subcarinal lymph nodes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "paratracheal_nodes",
+      "name_zh": "气管旁淋巴结",
+      "kind": "node_group",
+      "scope": "thorax",
+      "alias_patterns": [
+        "paratracheal (?:lymph )?nodes?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 5,
+      "observed_aliases": [
+        "paratracheal lymph nodes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "aortopulmonary_window",
+      "name_zh": "主肺动脉窗",
+      "kind": "space",
+      "scope": "thorax",
+      "alias_patterns": [
+        "aortopulmonary window"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 6,
+      "observed_aliases": [
+        "aortopulmonary window"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "chest_wall",
+      "name_zh": "胸壁",
+      "kind": "region",
+      "scope": "thorax",
+      "alias_patterns": [
+        "chest wall"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 34,
+      "observed_aliases": [
+        "chest wall"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "heart",
+      "name_zh": "心脏",
+      "kind": "organ",
+      "scope": "thorax",
+      "alias_patterns": [
+        "heart",
+        "cardiac chambers?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 3,
+      "observed_aliases": [
+        "heart"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "aorta",
+      "name_zh": "主动脉",
+      "kind": "vessel",
+      "scope": "body",
+      "alias_patterns": [
+        "aorta",
+        "aortic arch",
+        "ascending aorta",
+        "descending aorta"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 27,
+      "observed_aliases": [
+        "aorta",
+        "aortic arch",
+        "ascending aorta",
+        "descending aorta"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "pulmonary_artery",
+      "name_zh": "肺动脉",
+      "kind": "vessel",
+      "scope": "thorax",
+      "alias_patterns": [
+        "pulmonary arter(?:y|ies)"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 13,
+      "observed_aliases": [
+        "pulmonary arteries",
+        "pulmonary artery"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "vena_cava",
+      "name_zh": "腔静脉（需细分）",
+      "kind": "vessel_group",
+      "scope": "body",
+      "alias_patterns": [
+        "superior vena cava",
+        "inferior vena cava"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 16,
+      "observed_aliases": [
+        "inferior vena cava",
+        "superior vena cava"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "esophagus",
+      "name_zh": "食管",
+      "kind": "organ",
+      "scope": "body",
+      "alias_patterns": [
+        "esophagus",
+        "oesophagus",
+        "esophageal wall"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 2,
+      "observed_aliases": [
+        "esophagus"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "diaphragm",
+      "name_zh": "膈肌",
+      "kind": "muscle",
+      "scope": "thorax",
+      "alias_patterns": [
+        "diaphragm",
+        "diaphragmatic"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 6,
+      "observed_aliases": [
+        "diaphragm",
+        "diaphragmatic"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "rib",
+      "name_zh": "肋骨",
+      "kind": "bone_group",
+      "scope": "thorax",
+      "alias_patterns": [
+        "ribs?",
+        "costal bones?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 18,
+      "observed_aliases": [
+        "rib",
+        "ribs"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "sternum",
+      "name_zh": "胸骨",
+      "kind": "bone",
+      "scope": "thorax",
+      "alias_patterns": [
+        "sternum",
+        "sternal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 6,
+      "observed_aliases": [
+        "sternal",
+        "sternum"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "spinal_cord",
+      "name_zh": "脊髓",
+      "kind": "structure",
+      "scope": "body",
+      "alias_patterns": [
+        "spinal cord"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 0,
+      "observed_aliases": [],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "vertebra",
+      "name_zh": "椎骨",
+      "kind": "bone_group",
+      "scope": "body",
+      "alias_patterns": [
+        "vertebrae",
+        "vertebral bodies",
+        "vertebral body"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 23,
+      "observed_aliases": [
+        "vertebrae",
+        "vertebral bodies",
+        "vertebral body"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "thoracic_vertebra",
+      "name_zh": "胸椎",
+      "kind": "bone_group",
+      "scope": "thorax",
+      "alias_patterns": [
+        "thoracic vertebrae",
+        "thoracic spine"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 37,
+      "observed_aliases": [
+        "thoracic vertebrae"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "cervical_vertebra",
+      "name_zh": "颈椎",
+      "kind": "bone_group",
+      "scope": "head_neck",
+      "alias_patterns": [
+        "cervical vertebrae",
+        "cervical spine"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 14,
+      "observed_aliases": [
+        "cervical vertebrae"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "liver",
+      "name_zh": "肝脏",
+      "kind": "organ",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "liver",
+        "hepatic parenchyma",
+        "hepatic lesion"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 169,
+      "observed_aliases": [
+        "hepatic lesion",
+        "hepatic parenchyma",
+        "liver"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": true
+    },
+    {
+      "id": "hepatic_lobe",
+      "name_zh": "肝叶（未细分）",
+      "kind": "organ_part",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "hepatic lobes?",
+        "lobes? of the liver"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": "liver",
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 3,
+      "observed_aliases": [
+        "hepatic lobe"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "gallbladder",
+      "name_zh": "胆囊",
+      "kind": "organ",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "gallbladder",
+        "gall bladder"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 172,
+      "observed_aliases": [
+        "gallbladder"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "intrahepatic_bile_duct",
+      "name_zh": "肝内胆管",
+      "kind": "structure",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "intrahepatic bile ducts?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 149,
+      "observed_aliases": [
+        "intrahepatic bile duct",
+        "intrahepatic bile ducts"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "common_bile_duct",
+      "name_zh": "胆总管",
+      "kind": "structure",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "common bile duct"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 148,
+      "observed_aliases": [
+        "common bile duct"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "hepatic_hilum",
+      "name_zh": "肝门",
+      "kind": "region",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "hepatic hilum",
+        "porta hepatis"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 158,
+      "observed_aliases": [
+        "hepatic hilum"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "portal_vein",
+      "name_zh": "门静脉",
+      "kind": "vessel",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "portal vein"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 97,
+      "observed_aliases": [
+        "portal vein"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "spleen",
+      "name_zh": "脾脏",
+      "kind": "organ",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "spleen",
+        "splenic parenchyma"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 160,
+      "observed_aliases": [
+        "spleen"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "pancreas",
+      "name_zh": "胰腺",
+      "kind": "organ",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "pancreas",
+        "pancreatic parenchyma"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 173,
+      "observed_aliases": [
+        "pancreas"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "kidney",
+      "name_zh": "肾脏",
+      "kind": "organ",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "kidneys?",
+        "renal parenchyma"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 171,
+      "observed_aliases": [
+        "kidney",
+        "kidneys",
+        "renal parenchyma"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "adrenal_gland",
+      "name_zh": "肾上腺",
+      "kind": "organ",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "adrenal glands?",
+        "adrenals?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 172,
+      "observed_aliases": [
+        "adrenal",
+        "adrenal gland",
+        "adrenal glands"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "retroperitoneum",
+      "name_zh": "腹膜后",
+      "kind": "region",
+      "scope": "abdomen",
+      "alias_patterns": [
+        "retroperitoneum",
+        "retroperitoneal"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 26,
+      "observed_aliases": [
+        "retroperitoneal",
+        "retroperitoneum"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "para_aortic_nodes",
+      "name_zh": "主动脉旁淋巴结",
+      "kind": "node_group",
+      "scope": "body",
+      "alias_patterns": [
+        "para-aortic (?:lymph )?nodes?",
+        "paraaortic (?:lymph )?nodes?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 123,
+      "observed_aliases": [
+        "para-aortic lymph nodes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    },
+    {
+      "id": "axillary_nodes",
+      "name_zh": "腋窝淋巴结",
+      "kind": "node_group",
+      "scope": "thorax",
+      "alias_patterns": [
+        "axillary (?:lymph )?nodes?"
+      ],
+      "segmentation_support": "not_verified",
+      "provenance": "curated anatomical prior; observed usage audited separately",
+      "parent_id": null,
+      "hierarchy_note": "Lexical/anatomical grouping only; no automatic mask union, overlap exclusion or deep white-matter assignment.",
+      "observed_case_count": 4,
+      "observed_aliases": [
+        "axillary lymph nodes"
+      ],
+      "brain_training_observed_aliases": [],
+      "needs_context_review": false
+    }
+  ],
+  "attributes": {
+    "laterality": [
+      "left",
+      "right",
+      "bilateral",
+      "unspecified"
+    ],
+    "relations": [
+      "located_in",
+      "overlaps",
+      "adjacent_to",
+      "compresses",
+      "displaces",
+      "extends_into",
+      "unknown"
+    ]
+  },
+  "policy": {
+    "status": "candidate dictionary; no model-support or segmentation validation performed",
+    "scope": "anatomical structures and spaces; disease, morphology, severity are separate attributes",
+    "laterality": "Not encoded in concept id; coordinated scope requires review.",
+    "hierarchy": "Brain lobe / gyrus / tissue / relative-region distinctions retained; no automatic deep-WM lobe assignment.",
+    "holdout": "All splits used for descriptive audit only. Never use case-specific reference locations as inference queries.",
+    "training_export": "brain_training_aliases.json contains only alias observations from 702 training records. Canonical names remain curated prior.",
+    "private_data": "233 thymoma and 805 NPC records have no frozen split here; exploratory inventory only.",
+    "assertions": "Mention does not imply lesion, positive finding, invasion, or true anatomical overlap."
+  },
+  "source_scope": {
+    "brain_reference_records": 995,
+    "thymoma_reference_records": 233,
+    "npc_reference_records": 805,
+    "release": "Only aggregate vocabulary; source paths, patient IDs, report contexts and source reports are excluded."
+  }
+}

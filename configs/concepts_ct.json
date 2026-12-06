@@ -1,0 +1,18 @@
+{
+  "version": "thymoma_ct_initial_v1",
+  "concepts": [
+    {"id":"mediastinal_mass","positive":["A chest CT showing an anterior mediastinal mass."],"negative":["A chest CT without a mediastinal mass."]},
+    {"id":"thymoma","positive":["A chest CT showing a thymoma."],"negative":["A chest CT without a thymoma."]},
+    {"id":"thymic_carcinoma","positive":["A chest CT showing thymic carcinoma."],"negative":["A chest CT without thymic carcinoma."]},
+    {"id":"lymphoma","positive":["A chest CT showing mediastinal lymphoma."],"negative":["A chest CT without mediastinal lymphoma."]},
+    {"id":"cyst","positive":["A chest CT showing a mediastinal cyst."],"negative":["A chest CT without a mediastinal cyst."]},
+    {"id":"calcification","positive":["A chest CT showing a calcified mediastinal mass."],"negative":["A chest CT showing a mediastinal mass without calcification."]},
+    {"id":"necrosis","positive":["A chest CT showing necrosis within a mediastinal mass."],"negative":["A chest CT showing a mediastinal mass without necrosis."]},
+    {"id":"lobulation","positive":["A chest CT showing a lobulated mediastinal mass."],"negative":["A chest CT showing a mediastinal mass with smooth margins."]},
+    {"id":"invasion","positive":["A chest CT showing invasion of adjacent tissue by a mediastinal mass."],"negative":["A chest CT showing no invasion of adjacent tissue by a mediastinal mass."]},
+    {"id":"pleural_effusion","positive":["A chest CT showing pleural effusion."],"negative":["A chest CT without pleural effusion."]},
+    {"id":"pericardial_effusion","positive":["A chest CT showing pericardial effusion."],"negative":["A chest CT without pericardial effusion."]},
+    {"id":"lymphadenopathy","positive":["A chest CT showing enlarged mediastinal lymph nodes."],"negative":["A chest CT without enlarged mediastinal lymph nodes."]},
+    {"id":"lung_nodule","positive":["A chest CT showing a pulmonary nodule."],"negative":["A chest CT without a pulmonary nodule."]}
+  ]
+}

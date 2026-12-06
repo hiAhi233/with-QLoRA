@@ -1,0 +1,24 @@
+{
+  "language_model_dir": "weights/biomistral",
+  "quantize_4bit": true,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.1,
+  "lora_target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "visual_dim": 768,
+  "semantic_dim": 512,
+  "projection_hidden_dim": 1024,
+  "use_semantic": true,
+  "instruction_format": "mistral",
+  "language_instruction": "Write a concise English radiology report with exactly two sections, Findings and Impression, for a {domain} {modality} examination. This is language-format adaptation; use medically coherent report style.",
+  "instruction": "Generate an English radiology report with exactly two sections, Findings and Impression, for this {modality} examination. Base every statement only on the supplied visual and semantic evidence. Do not invent measurements or prior comparisons.\n",
+  "max_context_tokens": 2048,
+  "max_report_tokens": 384,
+  "projection_learning_rate": 0.0001,
+  "lora_learning_rate": 0.00002,
+  "weight_decay": 0.001,
+  "early_stopping_patience": 1
+}

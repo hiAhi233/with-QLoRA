@@ -1,0 +1,52 @@
+Built-in image_gen. Initial edit prompt
+
+Edit the provided scientific architecture figure, using it as the layout and aesthetic reference. Produce one polished accurate high-resolution landscape academic system diagram, about 16:9, white background, pastel blue frozen encoders, peach trainable projections, lavender decoder/training panels, fine black outlines, blue data arrows, green evidence-to-decoder arrows, dashed orange training supervision, purple dashed offline checkpoint transfer, snowflake and flame symbols with legend. Retain clean readable English text, improve spacing and hierarchy. Redraw wherever needed for accurate connections.
+
+Title: "ADM-Guided Medical Report Generation"
+Subtitle: "Few-shot localization + BiomedCLIP concept priors + DINOv2 vision + BioMistral with QLoRA"
+
+Correct full architecture:
+TOP STRIP: "Offline few-shot localization training". "K=32 support slices (16 lesion-free + 16 lesion-positive)" -> frozen "BiomedCLIP image encoder" -> trainable "Lesion head + foreground head". A separate "Lesion masks + image-derived foreground targets" feeds "Localization losses" during training only. Label "Validation-based checkpoint selection" leads to "Single / joint checkpoint bank". Purple dashed arrow from checkpoint bank DOWN INTO frozen "Anomaly localizer" (weights loaded for inference). Freeze image encoder, train lesion/foreground heads in stages. Do not draw gradient from reports into localizer.
+
+LEFT MAIN INPUT: two vertically stacked source boxes separated by "OR":
+"Brain MRI" with "T1 / T1c / T2 / FLAIR" and illustrative brain MRI slices.
+"Nasopharyngeal MRI" with "Axial T2 volume" and illustrative axial head-and-neck NASOPHARYNX MRI slices showing nasal cavity, skull base, bilateral soft tissue and bright MRI tissue. REPLACE ALL THYMOMA/CHEST CT CONTENT WITH THIS. Absolutely no chest scans, no lungs, no CT label. Put a modest label in this lower box "Report integration planned". Connect its output with a dashed blue arrow into the shared main path to signify planned extension, while Brain arrow solid.
+Inputs -> frozen "Anomaly localizer" with sublabel "Brain: FLAIR | NPC: T2" -> "Lesion score × foreground gate" and predicted heatmap -> "Top-3 slice selection" with sublabel "Predicted scores + slice spacing". Ground truth does not enter this inference path.
+
+TWO MAIN BRANCHES after SAME selected indices:
+UPPER: "ADM-enhanced slices" -> frozen "DINOv2 ViT-B/14" -> "3 × 3 patch pooling" -> trainable "Visual projection + position / type embeddings".
+Under enhancement formula "I_ADM = I × [gamma + (1-gamma) A]" and small text "A: min-max normalized predicted map; weak / flat map: original image".
+Visual projection dimensions "768 → 1024 → 4096". Add position/sequence/patch spatial encoding to projected visual tokens. Token count note "Brain (4 sequences): 108 visual tokens" and "NPC (1 sequence): 27 visual tokens (planned)". Do not suggest trainable DINOv2.
+LOWER: "Selected ORIGINAL slices" -> frozen "BiomedCLIP image encoder" -> small "Image–concept matching" node.
+Separate "Organ-specific positive / negative concept prompts" -> frozen "BiomedCLIP text encoder" -> "Fixed concept vectors (C × 512)". Send text prototype positive/negative comparison into matching node to obtain "Independent concept scores". Also send positive prototype vectors into trainable "Semantic projection" labeled "512 → 1024 → 4096"; send scores to a small gate AFTER the projection labeled "Concept-score weighting". Output "C semantic tokens". Accurate formula if room: "s_c × [P_sem(t_c) + e_sem]". Meaning prototype vectors shared across cases, scores image-dependent. Do not portray open-ended generated disease text, calibrated disease probabilities, or a free-form vocabulary-free classifier. Under this branch say "Brain: C=13 | NPC: organ-specific concepts required". Do not imply brain tumor prompts already work for NPC.
+
+GREEN MERGE: projected visual+position+type tokens and score-weighted semantic tokens -> "Evidence prefix concatenation".
+Token dimension note "Brain: (108 + 13) × 4096"; "NPC: (27 + C_NPC) × 4096 (planned)".
+"Report instruction" embeddings ALSO feed decoder prompt. The evidence dimensions exclude instruction tokens.
+-> "BioMistral-7B report decoder" containing frozen "4-bit NF4 base" and trainable "LoRA adapters". Add "Decoder-only; single autoregressive output".
+-> ONE report page labeled "Findings + Impression" (these two sections generated together, not two separate models).
+-> "Generated vs. reference reports" with "BLEU-1–4 / ROUGE-L". Separate "Test reference reports" arrow into evaluation box only.
+
+BOTTOM TRAINING BOX: "Report training supervision". "Training reference reports" -> "Report-token cross-entropy". Dashed ORANGE supervision arrows to visual projection+position/type embeddings, semantic projection and QLoRA adapters. A concise two-stage plan "1. Projection + position/type alignment" and "2. Projections + position/type + QLoRA". Ground truth report tokens as training targets only, no test reference into decoder. Frozen localizer, both BiomedCLIP encoders and DINOv2 for report training. Use noncrossing unambiguous arrows where possible.
+
+BOTTOM STATUS SMALL NOTE exactly: "Brain MRI report experiments completed | NPC localization available | NPC report integration planned".
+Legend: snowflake Frozen; flame Trainable; dashed orange Training supervision; dashed blue Planned extension.
+
+Do not preserve outdated footer "Report-model training pending", any CT claim, generic MRI always108 (only 4-sequence case108), fixed13 NPC concepts, or arbitrary 40 NPC evidence tokens. Keep compact readable labels rather than tiny prose, accurate diagram prioritized over decorative artwork. One complete image, no cropping.
+
+Correction prompt
+
+Correct the attached architecture figure with these specific REQUIRED changes. Keep its overall layout, colors, title, all correctly drawn modules and legend, and English text. This is a scientific correctness pass; prioritize exact text and correct directed edges.
+
+1. Remove ALL residual chest CT/lung cross-section illustrations. In BOTH the upper "ADM-enhanced slices" row and lower "Selected ORIGINAL slices" row, the second small thumbnail is currently a chest CT with lungs. Replace BOTH with an AXIAL T2 MRI of the nasopharynx/head-and-neck region (nasal cavity/skull base, symmetric neck soft tissues, NO lungs). Also ensure the far-left "Nasopharyngeal MRI" source thumbnails are axial slices rather than coronal face images.
+2. The green Evidence prefix concatenation box has a serious numeric typo. Its brain dimensions must read EXACTLY "Brain: (108 + 13) × 4096". Not 1008, not 100, not 128. NPC dimensions remain "NPC: (27 + C_NPC) × 4096" followed by "(planned)". If space is insufficient, enlarge the green box and move rightward decoder slightly. 108 is three selected slices times four brain sequences times nine pooled patches.
+3. FIX THE SEMANTIC BRANCH ARROWS. The node "Fixed concept vectors (C × 512)" must have TWO outgoing blue arrows:
+  (a) into "Image–concept matching", where it combines with the image encoder features;
+  (b) DIRECTLY into "Semantic projection" as the projection's data input.
+The output of Image–concept matching is a scalar score vector, so route this output along a clear bypass path ABOVE the semantic projector to the yellow "Concept-score weighting" gate. Put the label "Independent concept scores" on THIS bypass edge. It MUST NOT flow into the Semantic projection. The output of the Semantic projection MUST ALSO enter the yellow gate. In other words, vectors -> projection -> weighting gate, and image matching -> scores -> weighting gate. Then weighting gate -> C semantic tokens -> evidence prefix concatenation. Use careful non-overlapping elbow arrows with visible direction. The semantic formula "s_c × [P_sem(t_c) + e_sem]" is correct and can stay nearby. Projector label "512 → 1024 → 4096" must remain.
+4. Add a dashed ORANGE training supervision arrow from "Report-token cross-entropy" to the upper peach "Visual projection + position / type embeddings" module. There must be supervision of BOTH peach projectors plus LoRA. No training arrow to frozen encoders/localizer.
+5. Change upper-row token count note to exact readable "Brain: 3 slices × 4 sequences × 9 = 108 tokens" and "NPC: 3 slices × 1 sequence × 9 = 27 tokens (planned)". Keep it legible.
+6. Retain lower source label and footer explicitly marking NPC report integration planned, and Brain MRI report experiments completed.
+7. Where the offline top strip includes support examples, these are representative medical image slices, not a claimed complete 32-image array. Keep K=32 (16 lesion-free +16 lesion-positive).
+
+Return one corrected sharp landscape diagram. No extra commentary inside the art. No chest CT images anywhere, no fabricated counts, no broken arrows.

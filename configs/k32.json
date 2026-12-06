@@ -1,0 +1,21 @@
+{
+  "seed": 0,
+  "support_normal": 16,
+  "support_abnormal": 16,
+  "batch_size": 8,
+  "reference_steps": 2700,
+  "lesion_steps": 2700,
+  "foreground_steps": 1200,
+  "validate_every": 300,
+  "lesion_lr": 0.0001,
+  "foreground_lr": 0.001,
+  "weight_decay": 0.00001,
+  "grad_clip": 5.0,
+  "crop_size": 144,
+  "zoom_weights": [0.0, 0.25, 0.5],
+  "max_normal_fp": 0.01,
+  "dice_tolerance": 0.005,
+  "recall_tolerance": 0.0,
+  "normal_fp_tolerance": 0.001,
+  "min_pixel_auc_gain": 0.01
+}

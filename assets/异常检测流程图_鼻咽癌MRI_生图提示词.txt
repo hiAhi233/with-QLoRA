@@ -1,0 +1,54 @@
+Built-in image_gen edit
+
+Use case: precise-object-edit / scientific diagram illustration replacement.
+Image 1 is the EDIT TARGET, an existing two-panel anomaly detection method diagram.
+Image 2 is an actual axial T2 nasopharyngeal MRI slice to use as the anatomical visual reference.
+Image 3 is the corresponding nasopharyngeal lesion mask, a small irregular horizontal region near the center, to use as lesion-location and silhouette reference.
+
+Create a clean high-resolution edited copy of Image 1 at its original wide approximately 2:1 aspect ratio. Keep the complete figure, its A Training and B Inference panels, three training boxes, all arrows, colored headers, fonts, BiomedCLIP block, feature icons, head blocks, fusion/multiplication structure, legend, and ALL existing wording/numbers. Only replace every BRAIN anatomical illustration with NASOPHARYNX / HEAD-AND-NECK axial T2 MRI illustrations using Image 2, and update the single modality caption from "FLAIR slice" to "T2 MRI slice".
+
+Required anatomical replacements:
+1. Training step 1: replace the tiny brain MRI with a sharp axial nasopharyngeal T2 slice matching image 2. Replace its adjacent tiny oval brain tumor mask with the irregular nasopharyngeal lesion mask matching image 3, at the anatomically corresponding position. Do not leave an oval brain tumor.
+2. Training step 2: replace the white brain-shaped foreground silhouette on a black tile with a binary image-derived head/neck tissue foreground silhouette for the same axial plane, with appropriate nasal-air cavities. This is a tissue ROI, not a lesion mask.
+3. Inference left input: replace the brain scan with the same axial T2 nasopharyngeal anatomy. Caption exactly "T2 MRI slice".
+4. Inference "5 fixed views" tile: replace the full brain and all four tiny cropped brain patches with 1 full nasopharyngeal MRI plus 4 consistent crops from that SAME slice. Retain the label "1 full + 4 crops".
+5. P(lesion) tiny probability-map tile: show a localized warm hotspot corresponding to the central nasopharyngeal lesion from image 3, on a dark blue background, not an off-center brain hotspot.
+6. P(tissue) tiny probability-map tile: replace the brain-shaped tissue map with a head-and-neck tissue-shaped warm probability map of image 2's anatomy, with dark air cavities, on a dark blue background.
+7. Right "Anomaly heatmap" tile: replace the brain scan and lateral brain tumor hotspot with the same nasopharyngeal axial T2 scan. Place an illustrative red/yellow hotspot in the central posterior nasopharyngeal soft-tissue region aligned to mask image 3. Keep the surrounding anatomy grayscale. This is a schematic visualization.
+8. NO BRAIN slices or brain-shaped masks anywhere. No chest/CT imagery. Show distinct nasal cavity, skull base and bilateral neck soft tissue matching reference.
+
+Preserve these texts VERBATIM, including small text:
+"A Training"
+"1 Lesion head training"
+"Lesion masks + normal slices"
+"Focal, Dice, boundary, recall"
+"Train lesion head"
+"2 Foreground head training"
+"Weak tissue ROI + lesion masks"
+"Foreground / background loss"
+"Train foreground head"
+"Lesion head frozen"
+"3 K = 32 adaptation"
+"Start from prior MRI checkpoint"
+"16 normal + 16 abnormal slices"
+"600 steps"
+"Update lesion head only"
+"Foreground head frozen"
+"BiomedCLIP frozen throughout"
+"B Inference"
+"5 fixed views"
+"1 full + 4 crops"
+"Frozen BiomedCLIP"
+"Visual blocks 5, 8, 11"
+"Patch features"
+"Lesion head"
+"Foreground head"
+"P(lesion)"
+"P(tissue)"
+"Fuse 5 views"
+"Anomaly heatmap"
+"Slice score → Top-3 slices"
+"Frozen"
+"Trainable in indicated step"
+
+Produce one professionally typeset academic diagram with excellent sharpness and legibility, no added explanatory paragraphs, preserve all original panel geometry and overall graphical style. Do not alter algorithms or numerical hyperparameters.

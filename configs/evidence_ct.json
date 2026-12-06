@@ -1,0 +1,13 @@
+{
+  "localizer_checkpoint": "weights/localizer_ct/checkpoint_selected.pt",
+  "input_profile": "ct_full",
+  "biomedclip_dir": "weights/biomedclip",
+  "biomedbert_dir": "weights/biomedbert",
+  "dinov2_dir": "weights/dinov2",
+  "concept_file": "configs/concepts_ct.json",
+  "top_k": 3,
+  "slice_stride": 1,
+  "min_slice_gap": 3,
+  "patch_grid": 3,
+  "adm_gamma": 0.4
+}
